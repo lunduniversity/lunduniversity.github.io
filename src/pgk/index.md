@@ -87,7 +87,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 - Schema:
   - [TimeEdit 2026](https://cloud.timeedit.net/lu/web/lth1/ri11566250000YQQ28Z5507007y9Y3763gQ7g5X6Y65ZQ276.html) veckoschema för pgk som är en delmängd av hela schemat för [D1](https://cloud.timeedit.net/lu/web/lth1/ri11566950000YQQ25Z5577007y4Y3894gQ7g5X6Y65ZQ256.html) resp. [C1](https://cloud.timeedit.net/lu/web/lth1/ri11566850000YQQ25Z5577007y4Y3994gQ7g5X6Y65ZQ256.html)
-  - [Kapten Alloc 2026](https://fileadmin.cs.lth.se/pgk/kaptenalloc/) schematabell och filterfunktion med grupp+rum för resurstider och labbar
+  - [Kapten Alloc 2026](https://lunduniversity.github.io/pgk/kaptenalloc/) schematabell och filterfunktion med grupp+rum för resurstider och labbar
 - Kursmaterial:
   - [Kurskompendium hela kursen](https://fileadmin.cs.lth.se/pgk/compendium.pdf)
     (ca 800 sidor, anpassad för skärm)
@@ -370,7 +370,7 @@ Här finns också tips när du ska
   i kompendiet. Försök först att lösa quiz-övningarna baserat på dina studier av
   förklaringar av veckans begrepp i kompendiet, _innan_ du kollar här.
 - Du kan också träna på begrepp med hjälp av
-  [muntabot](https://fileadmin.cs.lth.se/pgk/muntabot/#muntabot)
+  [muntabot](https://lunduniversity.github.io/pgk/muntabot)
 
 <script type="text/javascript">
   $(function(){
