@@ -239,7 +239,7 @@ I kursen ingår följande **obligatoriska** examinationsmoment:
 
 - **Laborationer**: lär dig teorin genom praktiskt arbete.
 - **Projekt**: visa att du självständigt kan designa, implementera och felsöka ett större program.
-- **Muntligt prov**: visa att du har tillräcklig förståelse för kursens teori för att vara redo för efterföljande programmeringskurs. Godkända laborationer, projekt och muntligt prov ger betyg 3 på kursen. Du kan träna på muntliga provet med vår [muntabot](https://fileadmin.cs.lth.se/pgk/muntabot).
+- **Muntligt prov**: visa att du har tillräcklig förståelse för kursens teori för att vara redo för efterföljande programmeringskurs. Godkända laborationer, projekt och muntligt prov ger betyg 3 på kursen. Du kan träna på muntliga provet med vår [muntabot](https://lunduniversity.github.io/pgk/muntabot).
 
 Tentamen i januari är en *valfri* skrivning som kan ge överbetyg. **Alla uppmuntras att tentera**. För att få tentera krävs att alla obligatoriska moment är godkända. Tentamen skrivs med papper och penna och enda tillåtna hjälpmedel är [snabbreferensen](https://fileadmin.cs.lth.se/pgk/quickref.pdf).
 
