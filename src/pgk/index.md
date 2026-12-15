@@ -327,7 +327,7 @@ Länkar:
 
 ### Verktyg på LTH:s studentdatorer
 
-På LTH:s [Linuxdatorer i E-huset](https://fileadmin.cs.lth.se/cs/Bilder/Salar/Datorsalar_E-huset.pdf) (tillgänglig inom LU eller via [VPN](https://www.lu.se/student/it-tjanster-och-studentsupport/wifi-och-vpn)) finns alla dessa verktyg förinstallerade:
+På LTH:s [Linuxdatorer i E-huset](maps/Datorsalar_E-huset.pdf) finns alla dessa verktyg förinstallerade:
 
 - **Rekommenderad kodeditor:** VS Code startas med kommandot `code .`  
   (Tillägget `Scala Metals` är förinstallerat.)
