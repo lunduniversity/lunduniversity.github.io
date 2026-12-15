@@ -89,18 +89,18 @@ document.addEventListener("DOMContentLoaded", () => {
   - [TimeEdit 2026](https://cloud.timeedit.net/lu/web/lth1/ri11566250000YQQ28Z5507007y9Y3763gQ7g5X6Y65ZQ276.html) veckoschema för pgk som är en delmängd av hela schemat för [D1](https://cloud.timeedit.net/lu/web/lth1/ri11566950000YQQ25Z5577007y4Y3894gQ7g5X6Y65ZQ256.html) resp. [C1](https://cloud.timeedit.net/lu/web/lth1/ri11566850000YQQ25Z5577007y4Y3994gQ7g5X6Y65ZQ256.html)
   - [Kapten Alloc 2026](https://lunduniversity.github.io/pgk/kaptenalloc/) schematabell och filterfunktion med grupp+rum för resurstider och labbar
 - Kursmaterial:
-  - [Kurskompendium hela kursen](https://fileadmin.cs.lth.se/pgk/compendium.pdf)
+  - [Kurskompendium hela kursen](https://github.com/lunduniversity/introprog/releases/latest/download/compendium.pdf)
     (ca 800 sidor, anpassad för skärm)
-  - [Kurskompendium lp1](https://fileadmin.cs.lth.se/pgk/compendium1.pdf)
+  - [Kurskompendium lp1](https://github.com/lunduniversity/introprog/releases/latest/download/compendium1.pdf)
     (ca 400 sidor, anpassad för papper)
-  - [Kurskompendium lp2](https://fileadmin.cs.lth.se/pgk/compendium2.pdf)
+  - [Kurskompendium lp2](https://github.com/lunduniversity/introprog/releases/latest/download/compendium2.pdf)
     (ca 400 sidor, anpassad för papper)
-  - [Snabbreferens](https://fileadmin.cs.lth.se/pgk/quickref.pdf)
+  - [Snabbreferens](https://github.com/lunduniversity/introprog/releases/latest/download/quickref.pdf)
   - [Öppen källkod (Scala+Latex) som bygger kursmaterialet](http://github.com/lunduniversity/introprog)
 - Kodbibliotek `introprog-scalalib`:
   - [github.com/lunduniversity/introprog-scalalib](http://github.com/lunduniversity/introprog-scalalib)
-  - [Api-dokumentation `introprog-scalalib`](https://fileadmin.cs.lth.se/pgk/api)
-- Workspace med given kod till labbar: [fileadmin.cs.lth.se/pgk/workspace.zip](https://fileadmin.cs.lth.se/pgk/workspace.zip)
+  - [Api-dokumentation `introprog-scalalib`](https://fileadmin.cs.lth.se/pgk/api) (tillgänglig inom LU eller via [VPN](https://www.lu.se/student/it-tjanster-och-studentsupport/wifi-och-vpn))
+- Workspace med given kod till labbar: [github.com/lunduniversity/introprog/releases/latest/download/workspace.zip](https://github.com/lunduniversity/introprog/releases/latest/download/workspace.zip)
 - Lärplattform:
   - [Kursyta för pgk 2026 i Canvas](https://canvas.education.lu.se/courses/43030) (end. åtkomlig för registrerade studenter)
   - [Permanent öppen information i Canvas](https://canvas.education.lu.se/courses/35559)
@@ -132,7 +132,7 @@ Kursen har två delar: en för programmering ([*prog*](#programmering-prog)) och
 datoranvändning ([*dod*](#datorer-och-datoranvändning-dod)). Prog-delen pågår under alla kursens 14 läsveckor, medan
 dod-delen endast pågår under läsveckorna 1-2 (de två första veckorna i lp1) samt läsveckorna 8-9 (de två första veckorna i läsperiod 2).
 
-Prog-delen gavs för första gången 2016 för D-programmet. Här presenteras den pedagogiska idén samt **erfarenheter från kursens tre första år**: [Bilder](https://github.com/bjornregnell/scala-first-lessons) och [video (mp4)](https://fileadmin.cs.lth.se/pgk/scala-first-lessons.mp4). Presentationen gavs på konferensen *Scala Days* 2019 i Lusanne.
+Prog-delen gavs för första gången 2016 för D-programmet. Här presenteras den pedagogiska idén samt **erfarenheter från kursens tre första år**: [Bilder](https://github.com/bjornregnell/scala-first-lessons) och [video (mp4)](https://fileadmin.cs.lth.se/pgk/scala-first-lessons.mp4) (tillgänglig inom LU eller via [VPN](https://www.lu.se/student/it-tjanster-och-studentsupport/wifi-och-vpn)). Presentationen gavs på konferensen *Scala Days* 2019 i Lusanne.
 
 <iframe width="425" height="240" src="https://www.youtube.com/embed/ii_sC1TfpZY" title="Scala First Lessons from 3 student generations - Björn Regnell" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -191,10 +191,10 @@ I denna del lär du dig grundläggande programmeringsprinciper och datavetenskap
 
 - Föreläsningsbilder (prog):
   - Ladda ner föreläsningsbilder *per vecka*:
-    [fileadmin.cs.lth.se/pgk/lect-w01.pdf](https://fileadmin.cs.lth.se/pgk/lect-w01.pdf)
-    (byt `w01` mot önskad vecka) eller klicka på länk i tabellen nedan. De flesta föreläsningsbilder finns även i [kompendiet](https://fileadmin.cs.lth.se/pgk/compendium.pdf) förutom bilder med **vacker rosa** bakgrund som innehåller praktisk eller flyktig information.
+    [github.com/lunduniversity/introprog/releases/latest/download/lect-w01.pdf](https://github.com/lunduniversity/introprog/releases/latest/download/lect-w01.pdf)
+    (byt `w01` mot önskad vecka) eller klicka på länk i tabellen nedan. De flesta föreläsningsbilder finns även i [kompendiet](https://github.com/lunduniversity/introprog/releases/latest/download/compendium.pdf) förutom bilder med **vacker rosa** bakgrund som innehåller praktisk eller flyktig information.
   - Ladda ner *alla* föreläsningsbilder:
-    [fileadmin.cs.lth.se/pgk/all-lectures.pdf](https://fileadmin.cs.lth.se/pgk/all-lectures.pdf) 
+    [github.com/lunduniversity/introprog/releases/latest/download/all-lectures.pdf](https://github.com/lunduniversity/introprog/releases/latest/download/all-lectures.pdf) 
   - Kompilera veckans bilder direkt från GitHub (byt `w01` mot rätt vecka i
     adressen, kan låååång tid om omkompilering krävs):
     [`latexonline.cc/compile?git=https://github.com/lunduniversity/introprog&target=slides/lect-w01.tex&command=pdflatex`](https://latexonline.cc/compile?git=https://github.com/lunduniversity/introprog&target=slides/lect-w01.tex&command=pdflatex)
@@ -217,15 +217,15 @@ I denna del lär du dig grundläggande programmeringsprinciper och datavetenskap
 Kurskompendiet är [öppen källkod](https://github.com/lunduniversity/introprog/) och alla är välkomna att bidra enligt instruktioner i appendix i kompendiet. En tryckt version säljs till självkostnadspris via institutionen efter beställning på första föreläsningen.
 
 * **Kurskompendiet** i pdf: 
-  * [båda läsperioderna, anpassad för skärm](https://fileadmin.cs.lth.se/pgk/compendium.pdf)
-  * [läsperiod 1, anpassad för A4-papper](https://fileadmin.cs.lth.se/pgk/compendium1.pdf)
-  * [läsperiod 2, anpassad för A4-papper](https://fileadmin.cs.lth.se/pgk/compendium2.pdf)
-* **Snabbreferens** för Scala i pdf: [anpassad för A5-häfte](https://fileadmin.cs.lth.se/pgk/quickref.pdf) 
+  * [båda läsperioderna, anpassad för skärm](https://github.com/lunduniversity/introprog/releases/latest/download/compendium.pdf)
+  * [läsperiod 1, anpassad för A4-papper](https://github.com/lunduniversity/introprog/releases/latest/download/compendium1.pdf)
+  * [läsperiod 2, anpassad för A4-papper](https://github.com/lunduniversity/introprog/releases/latest/download/compendium2.pdf)
+* **Snabbreferens** för Scala i pdf: [anpassad för A5-häfte](https://github.com/lunduniversity/introprog/releases/latest/download/quickref.pdf) 
 * **Föreläsningsbilder** i pdf per vecka kan laddas ner här (byt `w01` mot önskad vecka): 
-  * [`fileadmin.cs.lth.se/pgk/lect-w01.pdf`](https://fileadmin.cs.lth.se/pgk/lect-w01.pdf) 
+  * [`github.com/lunduniversity/introprog/releases/latest/download/lect-w01.pdf`](https://github.com/lunduniversity/introprog/releases/latest/download/lect-w01.pdf) 
 
 ### Dokumentation (prog):
-* [Scala-biblioteket `introprog-scalalib`](https://fileadmin.cs.lth.se/pgk/api) med bl.a. [`introprog.PixelWindow`](https://fileadmin.cs.lth.se/pgk/api/introprog/PixelWindow.html)
+* [Scala-biblioteket `introprog-scalalib`](https://fileadmin.cs.lth.se/pgk/api) med bl.a. [`introprog.PixelWindow`](https://fileadmin.cs.lth.se/pgk/api/introprog/PixelWindow.html) (tillgänglig inom LU eller via [VPN](https://www.lu.se/student/it-tjanster-och-studentsupport/wifi-och-vpn))
 * [`scala-lang.org`](https://scala-lang.org) Scalas officiella hemsida.
 * [`scala-lang.org/api/current`](https://scala-lang.org/api/current/)  dokumentation av standarbiblioteket i Scala 3.
 * [`docs.scala-lang.org/`](https://docs.scala-lang.org/) den officiella platsen för handledning om Scala 3.
@@ -241,14 +241,14 @@ I kursen ingår följande **obligatoriska** examinationsmoment:
 - **Projekt**: visa att du självständigt kan designa, implementera och felsöka ett större program.
 - **Muntligt prov**: visa att du har tillräcklig förståelse för kursens teori för att vara redo för efterföljande programmeringskurs. Godkända laborationer, projekt och muntligt prov ger betyg 3 på kursen. Du kan träna på muntliga provet med vår [muntabot](https://lunduniversity.github.io/pgk/muntabot).
 
-Tentamen i januari är en *valfri* skrivning som kan ge överbetyg. **Alla uppmuntras att tentera**. För att få tentera krävs att alla obligatoriska moment är godkända. Tentamen skrivs med papper och penna och enda tillåtna hjälpmedel är [snabbreferensen](https://fileadmin.cs.lth.se/pgk/quickref.pdf).
+Tentamen i januari är en *valfri* skrivning som kan ge överbetyg. **Alla uppmuntras att tentera**. För att få tentera krävs att alla obligatoriska moment är godkända. Tentamen skrivs med papper och penna och enda tillåtna hjälpmedel är [snabbreferensen](https://github.com/lunduniversity/introprog/releases/latest/download/quickref.pdf).
 
 **Tidigare skrivningar:** 
 
-- Tentamen 2026-01-07: **Karaoke**   [skrivning i pdf](https://fileadmin.cs.lth.se/pgk/EDAB05-skrivning-2026jan07.pdf) och [lösning i pdf](https://fileadmin.cs.lth.se/pgk/EDAB05-losning-2026jan07.pdf)
-- Tentamen 2025-01-08: **4-i-rad**   [skrivning i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-skrivning-2025jan08.pdf) och [lösning i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-losning-2025jan08.pdf)
-- Tentamen 2024-01-04: **Finns i sjön**  [skrivning i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-skrivning-2024jan04.pdf), och [lösning i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-losning-2024jan04.pdf)
-- Tentamen 2023-01-07: **Bubblor**  [skrivning i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-skrivning-2023jan07.pdf), [bedömningsmall i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-losning-2023jan07.pdf)
+- Tentamen 2026-01-07: **Karaoke**   [skrivning i pdf](https://fileadmin.cs.lth.se/pgk/EDAB05-skrivning-2026jan07.pdf) och [lösning i pdf](https://fileadmin.cs.lth.se/pgk/EDAB05-losning-2026jan07.pdf) (tillgänglig inom LU eller via [VPN](https://www.lu.se/student/it-tjanster-och-studentsupport/wifi-och-vpn))
+- Tentamen 2025-01-08: **4-i-rad**   [skrivning i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-skrivning-2025jan08.pdf) och [lösning i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-losning-2025jan08.pdf) (tillgänglig inom LU eller via [VPN](https://www.lu.se/student/it-tjanster-och-studentsupport/wifi-och-vpn))
+- Tentamen 2024-01-04: **Finns i sjön**  [skrivning i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-skrivning-2024jan04.pdf), och [lösning i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-losning-2024jan04.pdf) (tillgänglig inom LU eller via [VPN](https://www.lu.se/student/it-tjanster-och-studentsupport/wifi-och-vpn))
+- Tentamen 2023-01-07: **Bubblor**  [skrivning i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-skrivning-2023jan07.pdf), [bedömningsmall i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-losning-2023jan07.pdf) (tillgänglig inom LU eller via [VPN](https://www.lu.se/student/it-tjanster-och-studentsupport/wifi-och-vpn))
 
 
 </div>
@@ -264,7 +264,7 @@ och går under varje läsperiods två första veckor.
 
 ### Operativsystem (dod)
 
-[Föreläsningsbilder w01-dod](https://fileadmin.cs.lth.se/pgk/lect-w01-dod.pdf) och laborationsinstruktioner finns i [kurskompendiet](https://fileadmin.cs.lth.se/pgk/compendium.pdf), lp1 vecka 1.
+[Föreläsningsbilder w01-dod](https://github.com/lunduniversity/introprog/releases/latest/download/lect-w01-dod.pdf) och laborationsinstruktioner finns i [kurskompendiet](https://github.com/lunduniversity/introprog/releases/latest/download/compendium.pdf), lp1 vecka 1.
 
 Länkar:
 
@@ -275,7 +275,7 @@ Länkar:
 
 ### Maskinkod (dod)
 
-[Föreläsningsbilder w02-dod](https://fileadmin.cs.lth.se/pgk/lect-w02-dod.pdf) och laborationsinstruktioner finns i [kurskompendiet](https://fileadmin.cs.lth.se/pgk/compendium.pdf), lp1 vecka 2.
+[Föreläsningsbilder w02-dod](https://github.com/lunduniversity/introprog/releases/latest/download/lect-w02-dod.pdf) och laborationsinstruktioner finns i [kurskompendiet](https://github.com/lunduniversity/introprog/releases/latest/download/compendium.pdf), lp1 vecka 2.
 
 Länkar:
 
@@ -286,7 +286,7 @@ Länkar:
 
 OBS! Denna föreläsning är flyttad till w07.
 
-[Föreläsningsbilder w08-dod](https://fileadmin.cs.lth.se/pgk/lect-w08-dod.pdf) och laborationsinstruktioner finns i [kurskompendiet](https://fileadmin.cs.lth.se/pgk/compendium.pdf), första veckan i lp2.
+[Föreläsningsbilder w08-dod](https://github.com/lunduniversity/introprog/releases/latest/download/lect-w08-dod.pdf) och laborationsinstruktioner finns i [kurskompendiet](https://github.com/lunduniversity/introprog/releases/latest/download/compendium.pdf), första veckan i lp2.
 
 Länkar:
 
@@ -301,11 +301,11 @@ Länkar:
 
 OBS! Git-labben är frivillig.
 
-[Föreläsningsbilder w09-dod](https://fileadmin.cs.lth.se/pgk/lect-w09-dod.pdf) och laborationsinstruktioner finns i [kurskompendiet](https://fileadmin.cs.lth.se/pgk/compendium.pdf), andra veckan i lp2.
+[Föreläsningsbilder w09-dod](https://github.com/lunduniversity/introprog/releases/latest/download/lect-w09-dod.pdf) och laborationsinstruktioner finns i [kurskompendiet](https://github.com/lunduniversity/introprog/releases/latest/download/compendium.pdf), andra veckan i lp2.
 
 Länkar:
 
-  - [Kurskompendium (Appendix G)](https://fileadmin.cs.lth.se/pgk/compendium.pdf)
+  - [Kurskompendium (Appendix G)](https://github.com/lunduniversity/introprog/releases/latest/download/compendium.pdf)
   - [Git and GitHub for Poets (YouTube)](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV)
   - [Pro Git (Chacon/Staub)](https://git-scm.com/book/en/v2)
   - [Git (officiell webbsida)](https://git-scm.com/)
@@ -327,7 +327,7 @@ Länkar:
 
 ### Verktyg på LTH:s studentdatorer
 
-På LTH:s [Linuxdatorer i E-huset](https://fileadmin.cs.lth.se/cs/Bilder/Salar/Datorsalar_E-huset.pdf) finns alla dessa verktyg förinstallerade:
+På LTH:s [Linuxdatorer i E-huset](https://fileadmin.cs.lth.se/cs/Bilder/Salar/Datorsalar_E-huset.pdf) (tillgänglig inom LU eller via [VPN](https://www.lu.se/student/it-tjanster-och-studentsupport/wifi-och-vpn)) finns alla dessa verktyg förinstallerade:
 
 - **Rekommenderad kodeditor:** VS Code startas med kommandot `code .`  
   (Tillägget `Scala Metals` är förinstallerat.)
