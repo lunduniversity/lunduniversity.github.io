@@ -245,10 +245,10 @@ Tentamen i januari är en *valfri* skrivning som kan ge överbetyg. **Alla uppmu
 
 **Tidigare skrivningar:** 
 
-- Tentamen 2026-01-07: **Karaoke**   [skrivning i pdf](https://fileadmin.cs.lth.se/pgk/EDAB05-skrivning-2026jan07.pdf) och [lösning i pdf](https://fileadmin.cs.lth.se/pgk/EDAB05-losning-2026jan07.pdf) (tillgänglig inom LU eller via [VPN](https://www.lu.se/student/it-tjanster-och-studentsupport/wifi-och-vpn))
-- Tentamen 2025-01-08: **4-i-rad**   [skrivning i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-skrivning-2025jan08.pdf) och [lösning i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-losning-2025jan08.pdf) (tillgänglig inom LU eller via [VPN](https://www.lu.se/student/it-tjanster-och-studentsupport/wifi-och-vpn))
-- Tentamen 2024-01-04: **Finns i sjön**  [skrivning i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-skrivning-2024jan04.pdf), och [lösning i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-losning-2024jan04.pdf) (tillgänglig inom LU eller via [VPN](https://www.lu.se/student/it-tjanster-och-studentsupport/wifi-och-vpn))
-- Tentamen 2023-01-07: **Bubblor**  [skrivning i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-skrivning-2023jan07.pdf), [bedömningsmall i pdf](https://fileadmin.cs.lth.se/pgk/EDAA45-losning-2023jan07.pdf) (tillgänglig inom LU eller via [VPN](https://www.lu.se/student/it-tjanster-och-studentsupport/wifi-och-vpn))
+- Tentamen 2026-01-07: **Karaoke**   [skrivning i pdf](exams/EDAB05-skrivning-2026jan07.pdf) och [lösning i pdf](exams/EDAB05-losning-2026jan07.pdf)
+- Tentamen 2025-01-08: **4-i-rad**   [skrivning i pdf](exams/EDAA45-skrivning-2025jan08.pdf) och [lösning i pdf](exams/EDAA45-losning-2025jan08.pdf)
+- Tentamen 2024-01-04: **Finns i sjön**  [skrivning i pdf](exams/EDAA45-skrivning-2024jan04.pdf), och [lösning i pdf](exams/EDAA45-losning-2024jan04.pdf)
+- Tentamen 2023-01-07: **Bubblor**  [skrivning i pdf](exams/EDAA45-skrivning-2023jan07.pdf), [bedömningsmall i pdf](exams/EDAA45-losning-2023jan07.pdf)
 
 
 </div>
