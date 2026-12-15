@@ -58,7 +58,7 @@ Prof. Regnell worked part time as **Senior Researcher** at Sony Ericsson, CTO Of
 
 ## Books
 
-* [**Introduktion till programmering med Scala**](https://fileadmin.cs.lth.se/pgk/compendium.pdf), Björn Regnell, (2016-2025) open source compendium in our [Scala-first course in programming](https://lunduniversity.github.io/pgk) at Lund University with [many contributors](https://github.com/lunduniversity/introprog/blob/master/contributors.tex). (It's in Swedish but an AI translator may help.)
+* [**Introduktion till programmering med Scala**](https://github.com/lunduniversity/introprog/releases/latest/download/compendium.pdf), Björn Regnell, (2016-2025) open source compendium in our [Scala-first course in programming](https://lunduniversity.github.io/pgk) at Lund University with [many contributors](https://github.com/lunduniversity/introprog/blob/master/contributors.tex). (It's in Swedish but an AI translator may help.)
 
 * [**Experimentation in Software Engineering**](https://link.springer.com/book/10.1007/978-3-662-69306-3), Wohlin, C., Runeson, P., Höst, M., Ohlsson, M.C., Regnell, B., Wesslén, A. ISBN 978-3-642-29043-5. This book more than [12000 citations](https://scholar.google.com/citations?hl=en&user=W37CtAwAAAAJ&pagesize=200) and is used by many universities in graduate education in Software Engineering.
 
