@@ -99,7 +99,7 @@ document.addEventListener("DOMContentLoaded", () => {
   - [Öppen källkod (Scala+Latex) som bygger kursmaterialet](http://github.com/lunduniversity/introprog)
 - Kodbibliotek `introprog-scalalib`:
   - [github.com/lunduniversity/introprog-scalalib](http://github.com/lunduniversity/introprog-scalalib)
-  - [Api-dokumentation `introprog-scalalib`](https://fileadmin.cs.lth.se/pgk/api) (tillgänglig inom LU eller via [VPN](https://www.lu.se/student/it-tjanster-och-studentsupport/wifi-och-vpn))
+  - [Api-dokumentation `introprog-scalalib`](api/index.html)
 - Workspace med given kod till labbar: [github.com/lunduniversity/introprog/releases/latest/download/workspace.zip](https://github.com/lunduniversity/introprog/releases/latest/download/workspace.zip)
 - Lärplattform:
   - [Kursyta för pgk 2026 i Canvas](https://canvas.education.lu.se/courses/43030) (end. åtkomlig för registrerade studenter)
@@ -225,7 +225,7 @@ Kurskompendiet är [öppen källkod](https://github.com/lunduniversity/introprog
   * [`github.com/lunduniversity/introprog/releases/latest/download/lect-w01.pdf`](https://github.com/lunduniversity/introprog/releases/latest/download/lect-w01.pdf) 
 
 ### Dokumentation (prog):
-* [Scala-biblioteket `introprog-scalalib`](https://fileadmin.cs.lth.se/pgk/api) med bl.a. [`introprog.PixelWindow`](https://fileadmin.cs.lth.se/pgk/api/introprog/PixelWindow.html) (tillgänglig inom LU eller via [VPN](https://www.lu.se/student/it-tjanster-och-studentsupport/wifi-och-vpn))
+* [Scala-biblioteket `introprog-scalalib`](api/index.html) med bl.a. [`introprog.PixelWindow`](api/introprog/PixelWindow.html)
 * [`scala-lang.org`](https://scala-lang.org) Scalas officiella hemsida.
 * [`scala-lang.org/api/current`](https://scala-lang.org/api/current/)  dokumentation av standarbiblioteket i Scala 3.
 * [`docs.scala-lang.org/`](https://docs.scala-lang.org/) den officiella platsen för handledning om Scala 3.

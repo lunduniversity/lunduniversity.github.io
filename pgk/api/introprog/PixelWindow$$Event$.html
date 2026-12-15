@@ -1,0 +1,364 @@
+<!DOCTYPE html><html data-pathToRoot="../" data-rawLocation="introprog/PixelWindow$$Event$" data-dynamicSideMenu="false"><head><meta charset="utf-8"></meta><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"></meta><title>Event</title><link rel="shortcut icon" type="image/x-icon" href="../favicon.ico"></link><script type="text/javascript" src="../scripts/theme.js"></script><script type="text/javascript" src="../scripts/searchData.js" defer="true"></script><script type="text/javascript" src="../scripts/scastieConfiguration.js" defer="true"></script><link rel="stylesheet" href="../styles/theme/bundle.css"></link><link rel="stylesheet" href="../styles/theme/components/bundle.css"></link><link rel="stylesheet" href="../styles/theme/components/button/bundle.css"></link><link rel="stylesheet" href="../styles/theme/layout/bundle.css"></link><link rel="stylesheet" href="../styles/nord-light.css"></link><link rel="stylesheet" href="../styles/dotty-icons.css"></link><link rel="stylesheet" href="../styles/filter-bar.css"></link><link rel="stylesheet" href="../styles/code-snippets.css"></link><link rel="stylesheet" href="../styles/searchbar.css"></link><link rel="stylesheet" href="../styles/social-links.css"></link><link rel="stylesheet" href="../styles/versions-dropdown.css"></link><link rel="stylesheet" href="../styles/content-contributors.css"></link><link rel="stylesheet" href="../styles/fontawesome.css"></link><script type="text/javascript" src="../hljs/highlight.pack.js" defer="true"></script><script type="text/javascript" src="../scripts/hljs-scala3.js" defer="true"></script><script type="text/javascript" src="../scripts/ux.js" defer="true"></script><script type="text/javascript" src="../scripts/common/component.js" defer="true"></script><script type="text/javascript" src="../scripts/common/utils.js" defer="true"></script><script type="text/javascript" src="../scripts/components/FilterBar.js" defer="true"></script><script type="text/javascript" src="../scripts/components/DocumentableList.js" defer="true"></script><script type="text/javascript" src="../scripts/components/Input.js" defer="true"></script><script type="text/javascript" src="../scripts/components/FilterGroup.js" defer="true"></script><script type="text/javascript" src="../scripts/components/Filter.js" defer="true"></script><script type="text/javascript" src="../scripts/scaladoc-scalajs.js" defer="true"></script><script type="text/javascript" src="../scripts/contributors.js" defer="true"></script><script type="text/javascript" src="https://code.jquery.com/jquery-3.5.1.min.js" defer="true"></script><script type="text/javascript" src="https://d3js.org/d3.v6.min.js" defer="true"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/graphlib-dot@0.6.2/dist/graphlib-dot.min.js" defer="true"></script><script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/dagre-d3/0.6.1/dagre-d3.min.js" defer="true"></script><script type="text/javascript" src="https://scastie.scala-lang.org/embedded.js" defer="true"></script><script type="text/javascript" src="../scripts/data.js" defer="true"></script><link rel="stylesheet" href="../styles/apistyles.css"></link><script>var pathToRoot = "../";</script></head><body><div id=""><div id="header" class="body-small"><div class="header-container-left"><a href="../" class="logo-container"><span class="project-name h300">introprog</span></a><span onclick="dropdownHandler(event)" class="text-button with-arrow" id="dropdown-trigger"><a><div class="projectVersion">1.5.0</div></a></span><div id="version-dropdown" class="dropdown-menu"></div></div><div class="header-container-right"><button id="search-toggle" class="icon-button"></button><span id="theme-toggle" class="icon-button"></span><span id="mobile-menu-toggle" class="icon-button hamburger"></span></div></div><div id="mobile-menu"><div class="mobile-menu-header body-small"><span class="mobile-menu-logo"><span class="project-name h300">introprog</span></span><button id="mobile-menu-close" class="icon-button close"></button></div><div class="mobile-menu-container body-medium"><input id="mobile-scaladoc-searchbar-input" class="scaladoc-searchbar-input" type="search" placeholder="Find anything"></input><span id="mobile-theme-toggle" class="mobile-menu-item mode"></span></div></div><span id="mobile-sidebar-toggle" class="floating-button"></span><div id="leftColumn" class="body-small"><div class="switcher-container"><a id="api-nav-button" class="switcher h100 selected" href="../index.html">API</a></div><nav id="api-nav" class="side-menu"><div class="ni n0 expanded"><span class="nh h100 expanded cs"><button class="ar icon-button expanded"></button><a href="../introprog.html"><span class="micon pa"></span><span>introprog</span></a></span><div class="ni n1"><span class="nh "><button class="ar icon-button "></button><a href="examples.html"><span class="micon pa"></span><span>examples</span></a></span><div class="ni n2"><span class="nh "><button class="ar icon-button "></button><a href="examples/TestBlockGame$.html"><span class="micon ob"></span><span>TestBlockGame</span></a></span><div class="ni n3 "><span class="nh "><a href="examples/TestBlockGame$$MovingBlock.html"><span class="micon cl"></span><span>MovingBlock</span></a></span></div><div class="ni n3"><span class="nh "><button class="ar icon-button "></button><a href="examples/TestBlockGame$$RandomBlocks.html"><span class="micon cl"></span><span>RandomBlocks</span></a></span><div class="ni n4 "><span class="nh "><a href="examples/TestBlockGame$$RandomBlocks$GameOver$.html"><span class="micon ob"></span><span>GameOver</span></a></span></div><div class="ni n4 "><span class="nh "><a href="examples/TestBlockGame$$RandomBlocks$Playing$.html"><span class="micon ob"></span><span>Playing</span></a></span></div><div class="ni n4 "><span class="nh "><a href="examples/TestBlockGame$$RandomBlocks$Starting$.html"><span class="micon ob"></span><span>Starting</span></a></span></div><div class="ni n4 "><span class="nh "><a href="examples/TestBlockGame$$RandomBlocks$State.html"><span class="micon tr"></span><span>State</span></a></span></div></div></div><div class="ni n2"><span class="nh "><button class="ar icon-button "></button><a href="examples/TestIO$.html"><span class="micon ob"></span><span>TestIO</span></a></span><div class="ni n3 "><span class="nh "><a href="examples/TestIO$$Person.html"><span class="micon cl"></span><span>Person</span></a></span></div></div><div class="ni n2 "><span class="nh "><a href="examples/TestPixelWindow$.html"><span class="micon ob"></span><span>TestPixelWindow</span></a></span></div></div><div class="ni n1 "><span class="nh "><a href="BlockGame.html"><span class="micon cl"></span><span>BlockGame</span></a></span></div><div class="ni n1 "><span class="nh "><a href="Dialog$.html"><span class="micon ob"></span><span>Dialog</span></a></span></div><div class="ni n1 "><span class="nh "><a href="IO$.html"><span class="micon ob"></span><span>IO</span></a></span></div><div class="ni n1 "><span class="nh "><a href="Image$.html"><span class="micon ob"></span><span>Image</span></a></span></div><div class="ni n1 "><span class="nh "><a href="Image.html"><span class="micon cl"></span><span>Image</span></a></span></div><div class="ni n1 expanded"><span class="nh h100 expanded cs"><button class="ar icon-button expanded"></button><a href="PixelWindow$.html"><span class="micon ob"></span><span>PixelWindow</span></a></span><div class="ni n2 expanded"><span class="nh h100 selected"><a href="#"><span class="micon ob"></span><span>Event</span></a></span></div></div><div class="ni n1 "><span class="nh "><a href="PixelWindow.html"><span class="micon cl"></span><span>PixelWindow</span></a></span></div><div class="ni n1"><span class="nh "><button class="ar icon-button "></button><a href="Swing$.html"><span class="micon ob"></span><span>Swing</span></a></span><div class="ni n2 "><span class="nh "><a href="Swing$$ImagePanel.html"><span class="micon cl"></span><span>ImagePanel</span></a></span></div></div></div></nav></div><div id="footer" class="body-small"><div class="left-container">Generated with</div><div class="right-container"><a href="https://github.com/lunduniversity/introprog-scalalib"><button class="icon-button gh"></button></a><div class="text">Dep. of Computer Science, Lund University, Faculty of Engineering LTH</div></div><div class="text-mobile">Dep. of Computer Science, Lund University, Faculty of Engineering LTH</div></div><div id="scaladoc-searchBar"></div><div id="main"><div class="breadcrumbs container"><a href="../index.html">introprog</a>/<a href="../introprog.html">introprog</a>/<a href="PixelWindow$.html">PixelWindow</a>/<a href="PixelWindow$$Event$.html">Event</a></div><div id="content" class="body-medium"><div><div class="cover-header">
+ <span class="icon"><span class="micon ob"></span></span>
+ <h1 class="h600 single">Event</h1>
+</div>
+<div class="fqname body-large">
+ <span>introprog.PixelWindow.Event</span>
+</div>
+<div class="main-signature mono-small-block">
+ <div class="signature">
+  <span class="modifiers"></span><span class="kind"><span t="k">object </span></span><a href="PixelWindow$$Event$.html" t="n" class="documentableName ">Event</a>
+ </div>
+</div>
+<div class="cover">
+ <div class="doc">
+  <p>An object with integers representing events that can happen in a PixelWindow.</p>
+ </div>
+ <section id="attributes">
+  <h2 class="h500">Attributes</h2>
+  <dl class="attributes">
+   <dt class="body-small">
+    Source
+   </dt>
+   <dd class="body-medium">
+    <a href="https://github.com/lunduniversity/introprog-scalalib/blob/master/src/main/scala/introprog/PixelWindow.scala#L40" target="_blank">PixelWindow.scala</a>
+   </dd>
+   <dt class="body-small">
+    Graph
+   </dt>
+   <dd class="body-medium">
+    <div id="inheritance-diagram" class="diagram-class showGraph">
+     <button type="button" class="label-only-button" onclick="zoomOut()">Reset zoom</button><button type="button" class="label-only-button" onclick="hideGraph()">Hide graph</button><button type="button" class="label-only-button" onclick="showGraph()">Show graph</button>
+     <svg id="graph"></svg>
+     <script type="text/dot" id="dot"> digraph g {
+ node0 [id=node0, label="<span style=\"color: #FFFFFF;\">object <a href=\"PixelWindow$$Event$.html\" t=\"n\">Event</a></span>", class="object vertex"];
+node1 [id=node1, label="<span style=\"color: #FFFFFF;\">class <span data-unresolved-link=\"\" t=\"n\">Object</span></span>", class="class vertex"];
+node2 [id=node2, label="<span style=\"color: #FFFFFF;\">class <span data-unresolved-link=\"\" t=\"n\">Any</span></span>", class="class vertex"];
+node3 [id=node3, label="<span style=\"color: #FFFFFF;\">trait <span data-unresolved-link=\"\" t=\"n\">Matchable</span></span>", class="trait vertex"];
+
+
+ node0 -> node1;
+node1 -> node2;
+node1 -> node3;
+node3 -> node2;
+
+}
+</script>
+    </div>
+   </dd>
+   <dt class="body-small">
+    Supertypes
+   </dt>
+   <dd class="body-medium">
+    <div class="mono-small-block supertypes">
+     <div>
+      class <span data-unresolved-link="" t="n">Object</span>
+     </div>
+     <div>
+      trait <span data-unresolved-link="" t="n">Matchable</span>
+     </div>
+     <div>
+      class <span data-unresolved-link="" t="n">Any</span>
+     </div><span></span>
+    </div>
+   </dd>
+   <dt class="body-small">
+    Self type
+   </dt>
+   <dd class="body-medium">
+    <div class="mono-small-block supertypes">
+     <span></span>
+     <div>
+      <a href="PixelWindow$$Event$.html" t="n">Event</a>.<span t="k">type</span>
+     </div>
+    </div>
+   </dd>
+  </dl>
+ </section>
+</div>
+<section id="members-list">
+ <h2 class="h500">Members list</h2>
+ <div class="documentableFilter">
+  <div class="filtersContainer"></div><input class="filterableInput" placeholder="Filter by any phrase" data-test-id="filterBarInput" type="search"><button class="clearButton label-only-button" data-test-id="filterBarClearButton">Clear all</button>
+ </div>
+ <div class="membersList expand">
+  <div class="tabs">
+   <div class="contents">
+    <section id="Value-members">
+     <div data-togglable="Value members" class="tab expand">
+      <div class="member-group-header">
+       <h3 data-togglable="Value members" class="h400">Value members</h3>
+      </div>
+      <section id="Concrete-methods">
+       <div class="documentableList expand">
+        <div class="documentableList-expander">
+         <button class="icon-button show-content expand"></button>
+         <h4 class="groupHeader h200">Concrete methods</h4>
+        </div>
+        <div class="documentableElement" id="show-78c">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">def </span></span><a href="PixelWindow$$Event$.html#show-78c" t="n" class="documentableName ">show</a>(<span t="k"></span><span t="k"></span><span data-unresolved-link="" t="n">event</span>: <span data-unresolved-link="" t="t">Int</span>): <span data-unresolved-link="" t="t">String</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>Returns a descriptive text for each <code>event</code>.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>Returns a descriptive text for each <code>event</code>.</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">
+               Source
+              </dt>
+              <dd class="body-medium">
+               <a href="https://github.com/lunduniversity/introprog-scalalib/blob/master/src/main/scala/introprog/PixelWindow.scala#L89" target="_blank">PixelWindow.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </section>
+      <section id="Concrete-fields">
+       <div class="documentableList expand">
+        <div class="documentableList-expander">
+         <button class="icon-button show-content expand"></button>
+         <h4 class="groupHeader h200">Concrete fields</h4>
+        </div>
+        <div class="documentableElement" id="KeyPressed-0">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">val </span></span><a href="PixelWindow$$Event$.html#KeyPressed-0" t="n" class="documentableName ">KeyPressed</a>: <span data-unresolved-link="" t="t">Int</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>An integer representing a key down event.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>An integer representing a key down event.</p>
+              <p>This value is returned by <a href="PixelWindow.html#lastEventType-0">introprog.PixelWindow.lastEventType</a> when the last event was that a user pressed a key on the keyboard. You can get a text describing the key by calling <a href="PixelWindow.html#lastKey-0">introprog.PixelWindow.lastKey</a></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">
+               Source
+              </dt>
+              <dd class="body-medium">
+               <a href="https://github.com/lunduniversity/introprog-scalalib/blob/master/src/main/scala/introprog/PixelWindow.scala#L47" target="_blank">PixelWindow.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="KeyReleased-0">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">val </span></span><a href="PixelWindow$$Event$.html#KeyReleased-0" t="n" class="documentableName ">KeyReleased</a>: <span data-unresolved-link="" t="t">Int</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>An integer representing a key up event.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>An integer representing a key up event.</p>
+              <p>This value is returned by <a href="PixelWindow.html#lastEventType-0">introprog.PixelWindow.lastEventType</a> when the last event was that a user released a key on the keyboard. You can get a text describing the key by calling <a href="PixelWindow.html#lastKey-0">introprog.PixelWindow.lastKey</a></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">
+               Source
+              </dt>
+              <dd class="body-medium">
+               <a href="https://github.com/lunduniversity/introprog-scalalib/blob/master/src/main/scala/introprog/PixelWindow.scala#L55" target="_blank">PixelWindow.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="MousePressed-0">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">val </span></span><a href="PixelWindow$$Event$.html#MousePressed-0" t="n" class="documentableName ">MousePressed</a>: <span data-unresolved-link="" t="t">Int</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>An integer representing a mouse button down event.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>An integer representing a mouse button down event.</p>
+              <p>This value is returned by <a href="PixelWindow.html#lastEventType-0">introprog.PixelWindow.lastEventType</a> when the last event was that a user pressed a mouse button. You can get the mouse position by calling <a href="PixelWindow.html#lastMousePos-0">introprog.PixelWindow.lastMousePos</a></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">
+               Source
+              </dt>
+              <dd class="body-medium">
+               <a href="https://github.com/lunduniversity/introprog-scalalib/blob/master/src/main/scala/introprog/PixelWindow.scala#L63" target="_blank">PixelWindow.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="MouseReleased-0">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">val </span></span><a href="PixelWindow$$Event$.html#MouseReleased-0" t="n" class="documentableName ">MouseReleased</a>: <span data-unresolved-link="" t="t">Int</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>An integer representing a mouse button up event.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>An integer representing a mouse button up event.</p>
+              <p>This value is returned by <a href="PixelWindow.html#lastEventType-0">introprog.PixelWindow.lastEventType</a> when the last thing that happened was that a user released a mouse button. You can get the mouse position by calling <a href="PixelWindow.html#lastMousePos-0">introprog.PixelWindow.lastMousePos</a></p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">
+               Source
+              </dt>
+              <dd class="body-medium">
+               <a href="https://github.com/lunduniversity/introprog-scalalib/blob/master/src/main/scala/introprog/PixelWindow.scala#L71" target="_blank">PixelWindow.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="Undefined-0">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">val </span></span><a href="PixelWindow$$Event$.html#Undefined-0" t="n" class="documentableName ">Undefined</a>: <span data-unresolved-link="" t="t">Int</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>An integer representing that no event is available.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>An integer representing that no event is available.</p>
+              <p>This value is returned by <a href="PixelWindow.html#lastEventType-0">introprog.PixelWindow.lastEventType</a> when <a href="PixelWindow.html#awaitEvent-fffffa90">introprog.PixelWindow.awaitEvent</a> has waited until its timeout or if <a href="PixelWindow.html#lastEventType-0">introprog.PixelWindow.lastEventType</a> was called before awaiting any event.</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">
+               Source
+              </dt>
+              <dd class="body-medium">
+               <a href="https://github.com/lunduniversity/introprog-scalalib/blob/master/src/main/scala/introprog/PixelWindow.scala#L86" target="_blank">PixelWindow.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="documentableElement" id="WindowClosed-0">
+         <div class="documentableElement-expander">
+          <button class="icon-button ar show-content"></button>
+          <div class="header monospace mono-medium">
+           <div class="signature">
+            <span class="modifiers"></span><span class="kind"><span t="k">val </span></span><a href="PixelWindow$$Event$.html#WindowClosed-0" t="n" class="documentableName ">WindowClosed</a>: <span data-unresolved-link="" t="t">Int</span>
+           </div>
+          </div>
+         </div>
+         <div class="docs">
+          <span class="modifiers"></span>
+          <div>
+           <div class="originInfo"></div>
+           <div class="memberDocumentation">
+            <div class="documentableBrief doc">
+             <p>An integer representing that a window close event has happened.</p>
+            </div>
+            <div class="cover">
+             <div class="doc">
+              <p>An integer representing that a window close event has happened.</p>
+              <p>This value is returned by <a href="PixelWindow.html#lastEventType-0">introprog.PixelWindow.lastEventType</a> when the last event was that a user has closed a window.</p>
+             </div>
+             <h2 class="h200">Attributes</h2>
+             <dl class="attributes attributes-small">
+              <dt class="body-small">
+               Source
+              </dt>
+              <dd class="body-medium">
+               <a href="https://github.com/lunduniversity/introprog-scalalib/blob/master/src/main/scala/introprog/PixelWindow.scala#L78" target="_blank">PixelWindow.scala</a>
+              </dd>
+             </dl>
+            </div>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+      </section>
+     </div>
+    </section>
+   </div>
+  </div>
+ </div>
+</section></div><div id="toc" class="body-small"><div id="toc-container"><span class="toc-title h200">In this article</span><nav class="toc-nav"><ul class="toc-list"><li><a href="#attributes">Attributes</a></li><li><a href="#members-list">Members list</a><ul><li><a href="#Value-members">Value members</a><ul><li><a href="#Concrete-methods">Concrete methods</a></li><li><a href="#Concrete-fields">Concrete fields</a></li></ul></li></ul></li></ul></nav></div></div></div><div id="footer" class="body-small mobile-footer"><div class="left-container">Generated with</div><div class="right-container"><a href="https://github.com/lunduniversity/introprog-scalalib"><button class="icon-button gh"></button></a><div class="text">Dep. of Computer Science, Lund University, Faculty of Engineering LTH</div></div><div class="text-mobile">Dep. of Computer Science, Lund University, Faculty of Engineering LTH</div></div></div></div></body></html>
